@@ -21,8 +21,8 @@ public class TestRunner {
 		BaseClass.browserLaunch();
 	}
 	
-	//@AfterClass
-	//public static void close() {
-	//	BaseClass.closeBrowser();
-	//}
+	@AfterClass
+	public static void close() {
+		BaseClass.closeBrowser();
+	}
 }

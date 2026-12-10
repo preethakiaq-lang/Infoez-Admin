@@ -342,7 +342,37 @@ public class PomClass extends BaseClass {
 	@FindBy(xpath="//div[text()='Profile updated']")
 	public WebElement savechangesupdated;
 	
+	@FindBy(xpath="//a[text()='All Businesses']")
+	public  WebElement  Allbusiness;
 	
+	@FindBy(xpath="//a[text()='Featured']")
+	public  WebElement  Featured;
+	
+	@FindBy(xpath="//a[text()='Top Rated']")
+	public  WebElement  TopRated;
+	
+	
+	@FindBy(xpath="//a[text()='Add your business']")
+	public  WebElement  Addyourbusiness;
+				
+	@FindBy(xpath="//a[text()='Pricing plans']")
+	public  WebElement Pricingplans;
+	
+	@FindBy(xpath="(//a[text()='How it works'])[2]")
+	public  WebElement Howclaimswork;
+	
+	@FindBy(xpath="(//a[text()='Pricing'])[2]")
+	public   WebElement Pricing;
+
+	@FindBy(xpath="//a[text()='Contact']")
+	public WebElement Contact;
+	
+	@FindBy(xpath = "//h1[@class='mt-2 font-display font-bold text-3xl sm:text-4xl tracking-tight']")
+	public WebElement businessheading;
+	
+	@FindBy(xpath = "//div[@class='mt-8 grid grid-cols-2 md:grid-cols-3 gap-4']")
+	public WebElement overviewcard;
+	//div[@class='mt-8 grid grid-cols-2 md:grid-cols-3 gap-4']
 	
 }
 
