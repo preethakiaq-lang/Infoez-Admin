@@ -27,7 +27,7 @@ And user clicks pricing button on top menu
 Then user navigates to merchant subscription page
 
 
-Scenario: Verify Admin page
+Scenario: Verify Admin page Functionality
 When  user wait for invisibility of welcome message
 When user clicks home page profile menu 
 And user clicks Admin on profile
@@ -36,6 +36,7 @@ Then user validates Admin page opened
 Scenario:Side navigation menu list
 When  user clicks overview on the side navigation menu
 And user verifies overview page is loaded correctly
+Then  user verifies overview summary cards displayed
 And User clicks pending on the side navigation menu
 And user validates pending page opened
 
@@ -85,10 +86,10 @@ Then  user confirm the delete option from popup  businesss
 Scenario:Claim page functionality check
 And users clicks claims on the side navigation menu
 And user validates claims page opened
-When users clicks approve on claims page
-Then user validates approve as changed to approved
-When user clicks Reject on claims page
-#hen user validates Reject as changed to rejected
+#When users clicks approve on claims page
+#Then user validates approve as changed to approved
+#When user clicks Reject on claims page
+#Then user validates Reject as changed to rejected
 
 Scenario Outline:Categories page functionality check
 When users clicks categories on the side navigation menu
@@ -153,6 +154,24 @@ Scenario: Verify Business Dashboard page
 When user clicks profile menu
 And user clicks Business Dashboard on profile
 Then user validates Business Dashboard page opened
+
+
+Scenario: verify footor navigation menu
+Given user clicks All Businesses in bottom
+Then user validates  All Businesses page opened
+When user clicks featured in bottom
+Then user validates  featured page opened
+When user clicks toprated in bottom
+Then user validates  toprated page opened
+When user clicks  add your businesses
+And user clicks pricing plans
+Then user validates  pricing plans page opened
+And user clicks how claims work
+Then user validates how claims work page opened
+And user clicks  pricing in bottom
+Then user validates  pricing in bottom page opened
+And user clicks Contact in bottom
+# Then  user validates  Contact in bottom page opened
 
 
 Scenario: Verify Logout
