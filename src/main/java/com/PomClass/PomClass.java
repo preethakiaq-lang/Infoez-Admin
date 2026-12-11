@@ -372,7 +372,7 @@ public class PomClass extends BaseClass {
 	
 	@FindBy(xpath = "//div[@class='mt-8 grid grid-cols-2 md:grid-cols-3 gap-4']")
 	public WebElement overviewcard;
-	//div[@class='mt-8 grid grid-cols-2 md:grid-cols-3 gap-4']
+	
 	
 }
 
