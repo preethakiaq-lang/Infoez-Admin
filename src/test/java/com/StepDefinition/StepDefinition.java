@@ -177,10 +177,10 @@ public class StepDefinition extends BaseClass{
     }
 
     @When("user clicks Reject on claims page")
-    public void user_clicks_reject_on_claims_page() {
-        click(R.Reject);
-    }
-
+    public void user_clicks_reject_on_claims_page() { 	
+    		click(R.Reject);	 
+     }
+        
     @Then("user validates Reject as changed to rejected")
     public void user_validates_reject_as_changed_to_rejected() {
     	String actualStatus=getText(R.rejectchangestatus);
@@ -516,6 +516,7 @@ public class StepDefinition extends BaseClass{
 
     @When("user clicks Reject businesses request")
     public void user_clicks_reject_businesses_request() {
+    	waitforvisibility(R.Rejected);
         click(R.Rejected);
     }
 
@@ -582,6 +583,100 @@ public class StepDefinition extends BaseClass{
 
     }
 
+    @Given("user clicks All Businesses in bottom")
+    public void user_clicks_all_businesses_in_bottom() {
+       waitforvisibility(R.Allbusiness);
+       movetoelements(R.Allbusiness);
+    }
+
+    @Then("user validates  All Businesses page opened")
+    public void user_validates_all_businesses_page_opened() {
+    	waitforvisibility(R.businessheading);
+    	Assert.assertTrue(isDisplayed(R.businessheading));
+		 System.out.println("Footer page opened successfully:"+getText(R.businessheading));
+    }
+
+    @When("user clicks featured in bottom")
+    public void user_clicks_featured_in_bottom() {
+    	waitforvisibility(R.Featured);
+	       movetoelements(R.Featured);
+    }
+
+    @Then("user validates  featured page opened")
+    public void user_validates_featured_page_opened() {
+    	Assert.assertTrue(isDisplayed(R.businessheading));
+		 System.out.println("Footer page opened successfully:"+getText(R.businessheading));
+    }
+
+    @When("user clicks toprated in bottom")
+    public void user_clicks_toprated_in_bottom() {
+    	waitforvisibility(R.TopRated);
+	       movetoelements(R.TopRated);
+    }
+
+    @Then("user validates  toprated page opened")
+    public void user_validates_toprated_page_opened() {
+    	Assert.assertTrue(isDisplayed(R.businessheading));
+		 System.out.println("Footer page opened successfully:"+getText(R.businessheading));
+    }
+
+    @When("user clicks  add your businesses")
+    public void user_clicks_add_your_businesses() {
+        
+    waitforvisibility(R.Addyourbusiness);
+       movetoelements(R.Addyourbusiness);
+    }
+
+    @Then("user clicks pricing plans")
+    public void user_clikcs_pricing_plans() {
+    	 waitforvisibility(R.Pricingplans);
+	       movetoelements(R.Pricingplans);
+    }
+
+    @Then("user validates  pricing plans page opened")
+    public void user_validates_pricing_plans_page_opened() {
+    	Assert.assertTrue(isDisplayed(R.subscriptionpagetitle));
+		 System.out.println("Footer page opened successfully:"+getText(R.subscriptionpagetitle));
+    }
+
+   
+
+    @Then("user clicks how claims work")
+    public void user_clicks_how_claims_work() {
+    	 waitforvisibility(R.Howclaimswork);
+	       movetoelements(R.Howclaimswork);
+        
+    }
+
+    @Then("user validates how claims work page opened")
+    public void user_validates_how_claims_work_page_opened() {
+    	Assert.assertTrue(isDisplayed(R.Howitworkspageheader));
+		 System.out.println("Footer page opened successfully:"+getText(R.Howitworkspageheader));
+    }
+
+    @Then("user clicks  pricing in bottom")
+    public void user_clicks_pricing_in_bottom() {
+    	waitforvisibility(R.Pricing);
+	       movetoelements(R.Pricing);
+    }
+
+    @Then("user validates  pricing in bottom page opened")
+    public void user_validates_pricing_in_bottom_page_opened() {
+    	Assert.assertTrue(isDisplayed(R.subscriptionpagetitle));
+		 System.out.println("Footer page opened successfully:"+getText(R.subscriptionpagetitle));
+    }
+
+    @Then("user clicks Contact in bottom")
+    public void user_clicks_contact_in_bottom() {
+    	waitforvisibility(R.Contact);
+	       movetoelements(R.Contact);
+    }
+
+    @Then("user verifies overview summary cards displayed")
+    public void user_verifies_overview_summary_cards_displayed() {
+    	Assert.assertTrue(isDisplayed(R.overviewcard));
+		 System.out.println("Footer page opened successfully:"+getText(R.overviewcard));
+    }
 
 
 
